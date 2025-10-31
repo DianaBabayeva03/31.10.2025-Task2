@@ -1,0 +1,14 @@
+C:\Users\mammadova.fidan\source\repos\PracticeSPA101\PracticeSPA101\bin\Debug\net8.0\PracticeSPA101.exe
+C:\Users\mammadova.fidan\source\repos\PracticeSPA101\PracticeSPA101\bin\Debug\net8.0\PracticeSPA101.deps.json
+C:\Users\mammadova.fidan\source\repos\PracticeSPA101\PracticeSPA101\bin\Debug\net8.0\PracticeSPA101.runtimeconfig.json
+C:\Users\mammadova.fidan\source\repos\PracticeSPA101\PracticeSPA101\bin\Debug\net8.0\PracticeSPA101.dll
+C:\Users\mammadova.fidan\source\repos\PracticeSPA101\PracticeSPA101\bin\Debug\net8.0\PracticeSPA101.pdb
+C:\Users\mammadova.fidan\source\repos\PracticeSPA101\PracticeSPA101\obj\Debug\net8.0\PracticeSPA101.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mammadova.fidan\source\repos\PracticeSPA101\PracticeSPA101\obj\Debug\net8.0\PracticeSPA101.AssemblyInfoInputs.cache
+C:\Users\mammadova.fidan\source\repos\PracticeSPA101\PracticeSPA101\obj\Debug\net8.0\PracticeSPA101.AssemblyInfo.cs
+C:\Users\mammadova.fidan\source\repos\PracticeSPA101\PracticeSPA101\obj\Debug\net8.0\PracticeSPA101.csproj.CoreCompileInputs.cache
+C:\Users\mammadova.fidan\source\repos\PracticeSPA101\PracticeSPA101\obj\Debug\net8.0\PracticeSPA101.dll
+C:\Users\mammadova.fidan\source\repos\PracticeSPA101\PracticeSPA101\obj\Debug\net8.0\refint\PracticeSPA101.dll
+C:\Users\mammadova.fidan\source\repos\PracticeSPA101\PracticeSPA101\obj\Debug\net8.0\PracticeSPA101.pdb
+C:\Users\mammadova.fidan\source\repos\PracticeSPA101\PracticeSPA101\obj\Debug\net8.0\PracticeSPA101.genruntimeconfig.cache
+C:\Users\mammadova.fidan\source\repos\PracticeSPA101\PracticeSPA101\obj\Debug\net8.0\ref\PracticeSPA101.dll
